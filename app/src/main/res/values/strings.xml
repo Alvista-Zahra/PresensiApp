@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">PresensiApp</string>
+    <string-array name="kehadiran">
+        <item>Hadir tepat waktu</item>
+        <item>Sakit</item>
+        <item>Terlambat</item>
+        <item>Izin</item>
+    </string-array>
+</resources>
